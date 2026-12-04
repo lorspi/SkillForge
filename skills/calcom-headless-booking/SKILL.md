@@ -1,4 +1,6 @@
 ---
+name: calcom-headless-booking
+description: Implementa un sistema de reservas headless y white-label sobre la Platform API v2 de Cal.com, sin iframes ni widgets — Drawer responsivo multi-paso en React + TypeScript (shadcn/ui, Tailwind, TanStack Query, Zod), proxy en Cloudflare Workers que protege la API Key con caché KV de disponibilidad y circuit breaker ante 429, y webhook con firma HMAC que envía correos de confirmación y cancelación con la marca propia vía Resend. Úsala cuando pidan integrar Cal.com, "agendamiento", "reservas", "agendar cita/reunión", un calendario de disponibilidad propio, reemplazar el embed de Cal.com o enviar correos de reserva con branding propio.
 inclusion: manual
 ---
 

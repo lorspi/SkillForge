@@ -1,6 +1,6 @@
 ---
 name: wompi-payments
-description: Skill para integrar Wompi (pasarela de pagos colombiana) en proyectos con Convex backend. Cubre configuración, widget de checkout, firma de integridad, webhook y procesamiento de pagos.
+description: Integra Wompi (pasarela de pagos colombiana de Bancolombia; tarjetas, PSE, Nequi) en proyectos React con backend Convex — variables de entorno, referencia de pago, firma de integridad SHA-256, WidgetCheckout, webhook con verificación de checksum, tabla y estados de pago, sandbox vs. producción y tarjetas de prueba. Úsala cuando pidan "integrar Wompi", "cobrar en pesos colombianos (COP)", "pagos con PSE o Nequi", "checkout", "pasarela de pago en Colombia" o procesar pagos con Convex.
 version: 1.0.0
 ---
 

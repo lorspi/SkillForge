@@ -1,4 +1,6 @@
 ---
+name: dynamic-og-prerender
+description: Genera metaetiquetas Open Graph y Twitter Card por página en SPAs y sitios estáticos sin SSR (React, Vue, Svelte con Vite…), creando en el build un index.html estático por ruta con título, descripción e imagen propios a partir de Markdown con frontmatter, JSON o un CMS. Los rastreadores de redes sociales ven las etiquetas correctas y los usuarios siguen con la SPA. Funciona en Firebase Hosting, Netlify, Vercel, Cloudflare Pages o GitHub Pages. Úsala cuando pidan "Open Graph", "og:image", "vista previa al compartir en WhatsApp/Facebook/LinkedIn/X", "meta tags por página" o que los enlaces del blog o de productos se vean bien al compartirlos, y el proyecto no tenga un framework SSR que ya lo resuelva.
 inclusion: manual
 ---
 

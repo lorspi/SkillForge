@@ -1,3 +1,8 @@
+---
+name: printable-document-view
+description: Crea en React + Tailwind CSS una vista de documento lista para imprimir o guardar como PDF con window.print(), sin librerías de PDF — página A4 simulada en pantalla que coincide con la impresa, estilos @media print, nombre del PDF desde document.title, varias páginas, firma, montos en letras (español) y variante en modal. Úsala cuando pidan generar o descargar un PDF, una factura, cotización, recibo, certificado, contrato, cuenta de cobro u otro documento imprimible desde la app.
+---
+
 # Skill: Printable Document View (PDF-ready)
 
 Creates a document/invoice view component optimized for printing to PDF via `window.print()`. Uses React + Tailwind CSS with a simulated A4 page layout on screen that maps perfectly to a printed page.

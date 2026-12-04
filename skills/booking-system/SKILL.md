@@ -1,4 +1,6 @@
 ---
+name: booking-system
+description: Guía para implementar un sistema de agendamiento multi-paso en cualquier proyecto React + TypeScript, independiente del diseño y del proveedor — wizard con state machine dentro de un drawer (datos del cliente, fecha y hora, confirmación, éxito), shadcn/ui + Tailwind + date-fns, manejo de zonas horarias, cliente API y contrato REST de backend (GET /availability, POST /bookings) que sirve con Google Calendar, Outlook, Cal.com, Calendly o base de datos propia, más accesibilidad WCAG 2.1 AA y Turnstile opcional. Úsala cuando pidan un formulario de "agendar cita", "reservar reunión", "agendamiento", "booking", selector de horarios disponibles o un flujo de reservas sin un proveedor concreto (para Cal.com headless usa calcom-headless-booking).
 inclusion: manual
 ---
 

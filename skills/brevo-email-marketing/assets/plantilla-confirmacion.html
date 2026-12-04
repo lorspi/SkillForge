@@ -1,0 +1,105 @@
+<!doctype html>
+<!--
+  Plantilla de doble confirmación para Brevo. La IA reemplaza los marcadores %%...%% con la marca del proyecto
+  y BORRA este comentario. Reglas que no se tocan:
+  - {{ doubleoptin }} es el enlace de confirmación: va SOLO en href (botón y enlace de respaldo).
+  - {{ contact.FIRSTNAME }} saluda por el nombre; cámbialo si la cuenta usa otro atributo (p. ej. NOMBRE).
+    Si el formulario no pide nombre, quita el saludo con nombre (deja "Hola," a secas).
+  - Todo el estilo va en línea y en tablas: los clientes de correo ignoran casi todo el CSS moderno.
+  - Las imágenes deben estar en una URL https pública (p. ej. https://midominio.com/email/logo.png), PNG, no SVG.
+  - Una plantilla por formulario si el mensaje cambia (newsletter, lista de espera, recurso…); todas con etiqueta "optin".
+  Textos: %%PREVIEW%% vista previa en la bandeja · %%MENSAJE%% qué va a recibir al confirmar
+          (p. ej. "Confirma tu correo y cada mes te llega el boletín de Marca." / "…y te avisamos el día que Marca abra.")
+  Colores: %%FONDO%% fondo exterior · %%TARJETA%% tarjeta · %%TINTA%% texto principal y botón ·
+           %%TEXTO_SUAVE%% texto secundario · %%ACENTO%% detalle de marca · %%SOBRE_TINTA%% texto sobre el botón
+-->
+<html lang="%%IDIOMA%%" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<title>Confirma tu correo · %%MARCA%%</title>
+<style>
+  :root { color-scheme: light; supported-color-schemes: light; }
+  body { margin: 0; padding: 0; background: %%FONDO%%; }
+  table { border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; }
+  img { border: 0; outline: none; text-decoration: none; display: block; }
+  a { color: %%TINTA%%; }
+  @media (max-width: 620px) {
+    .shell { width: 100% !important; }
+    .pad { padding-left: 24px !important; padding-right: 24px !important; }
+    .h1 { font-size: 36px !important; line-height: 40px !important; }
+    .btn a { display: block !important; }
+  }
+</style>
+</head>
+<body style="margin:0; padding:0; background:%%FONDO%%;">
+  <!-- Texto de vista previa en la bandeja de entrada -->
+  <div style="display:none; max-height:0; overflow:hidden; mso-hide:all; font-size:1px; line-height:1px; color:%%FONDO%%;">
+    %%PREVIEW%%</div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:%%FONDO%%;">
+    <tr>
+      <td align="center" style="padding:32px 12px 40px;">
+        <table role="presentation" class="shell" width="600" cellpadding="0" cellspacing="0" style="width:600px; max-width:600px;">
+          <tr>
+            <td class="pad" style="padding:8px 40px 28px;">
+              <a href="%%URL_SITIO%%" target="_blank" style="text-decoration:none;">
+                <img src="%%URL_LOGO_PNG%%" width="140" alt="%%MARCA%%" style="width:140px; height:auto;">
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td style="background:%%TARJETA%%; border-radius:24px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td class="pad" style="padding:44px 48px 8px; font-family:%%FUENTE%%;">
+                    <h1 class="h1" style="margin:0; font-size:44px; line-height:46px; font-weight:800; letter-spacing:-1px; color:%%TINTA%%;">
+                      Confirma tu correo<span style="color:%%ACENTO%%;">.</span>
+                    </h1>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="pad" style="padding:24px 48px 8px; font-family:%%FUENTE%%; font-size:18px; line-height:28px; color:%%TEXTO_SUAVE%%;">
+                    Hola {{ contact.FIRSTNAME }}, gracias por suscribirte. %%MENSAJE%%
+                  </td>
+                </tr>
+                <tr>
+                  <td class="pad btn" style="padding:28px 48px 12px;">
+                    <table role="presentation" cellpadding="0" cellspacing="0">
+                      <tr>
+                        <td align="center" bgcolor="%%TINTA%%" style="border-radius:999px; background:%%TINTA%%;">
+                          <a href="{{ doubleoptin }}" target="_blank" style="display:inline-block; padding:17px 34px; border-radius:999px; background:%%TINTA%%; color:%%SOBRE_TINTA%%; font-family:%%FUENTE%%; font-size:17px; line-height:22px; font-weight:700; text-decoration:none;">
+                            Confirmar mi correo &nbsp;&rarr;
+                          </a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="pad" style="padding:4px 48px 44px; font-family:%%FUENTE%%; font-size:14px; line-height:22px; color:%%TEXTO_SUAVE%%;">
+                    Sin confirmar no te escribimos. Si no fuiste tú, ignora este correo.
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class="pad" style="padding:24px 40px 0; font-family:%%FUENTE%%; font-size:13px; line-height:20px; color:%%TEXTO_SUAVE%%;">
+              ¿El botón no funciona? <a href="{{ doubleoptin }}" target="_blank" style="color:%%TINTA%%;">Confirma desde este enlace</a>.
+            </td>
+          </tr>
+          <tr>
+            <td class="pad" style="padding:20px 40px 0; font-family:%%FUENTE%%; font-size:13px; line-height:20px; color:%%TEXTO_SUAVE%%;">
+              %%MARCA%% · %%RESPONSABLE%%<br>
+              <a href="%%URL_PRIVACIDAD%%" target="_blank" style="color:%%TINTA%%;">Política de privacidad</a> &nbsp;·&nbsp; <a href="mailto:%%CORREO_CONTACTO%%" style="color:%%TINTA%%;">%%CORREO_CONTACTO%%</a>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

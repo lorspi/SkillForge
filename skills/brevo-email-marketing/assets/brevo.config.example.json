@@ -1,0 +1,28 @@
+{
+  "carpeta": "Mi proyecto",
+  "remitente": { "nombre": "Mi proyecto", "correo": "hola@midominio.com" },
+  "atributoNombre": "FIRSTNAME",
+  "atributos": {
+    "FORMULARIO": "text",
+    "FECHA_CONSENTIMIENTO": "date",
+    "ORIGEN": "text"
+  },
+  "listas": {
+    "newsletter": "Mi proyecto · newsletter"
+  },
+  "plantillas": {
+    "confirmacion": {
+      "archivo": "emails/brevo-confirmacion.html",
+      "nombre": "Mi proyecto · confirmación de suscripción",
+      "asunto": "Confirma tu suscripción"
+    }
+  },
+  "formularios": {
+    "newsletter": {
+      "listas": ["newsletter"],
+      "plantilla": "confirmacion",
+      "redireccion": "https://midominio.com/gracias/"
+    }
+  },
+  "ids": { "listas": {}, "plantillas": {} }
+}

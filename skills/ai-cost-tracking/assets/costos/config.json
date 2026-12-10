@@ -1,0 +1,9 @@
+{
+  "proyecto": "NOMBRE DEL PROYECTO",
+  "moneda": "USD",
+  "locale": "es-CO",
+  "zonaHoraria": "",
+  "fuentes": { "claude": true, "manual": true },
+  "claude": { "carpetas": [] },
+  "usdPorCredito": {}
+}

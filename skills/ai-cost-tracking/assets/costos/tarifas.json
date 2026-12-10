@@ -1,0 +1,11 @@
+{
+  "fuente": "Tarifas públicas de la API de cada proveedor (USD por millón de tokens). CONFIRMAR antes de cotizar: cambian con frecuencia.",
+  "consultadas": "AAAA-MM-DD",
+  "cache": { "escritura5m": 1.25, "escritura1h": 2 },
+  "modelos": {
+    "claude-opus-5-5": { "entrada": 4, "salida": 20, "cacheLectura": 0.2 },
+    "claude-sonnet-5-5": { "entrada": 2, "salida": 10, "cacheLectura": 0.1 },
+    "claude-haiku-5-5": { "entrada": 0.1, "salida": 0.5, "cacheLectura": 0.01 },
+    "claude-fable-5-2": { "entrada": 8, "salida": 40, "cacheLectura": 0.2 }
+  }
+}

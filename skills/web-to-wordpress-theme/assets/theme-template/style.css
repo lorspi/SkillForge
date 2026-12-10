@@ -1,0 +1,13 @@
+/*
+Theme Name: __THEME_NAME__
+Theme URI: https://__SITE_DOMAIN__
+Author: __AUTHOR__
+Description: Tema a medida para __THEME_NAME__. Las secciones de cada página son bloques Gutenberg (Carbon Fields) y todo el contenido es administrable desde WordPress.
+Version: 1.0.0
+Requires at least: 6.5
+Requires PHP: 7.4
+License: GPL-2.0-or-later
+Text Domain: __THEME_SLUG__
+*/
+
+/* Los estilos reales viven en assets/css/theme.css. Este archivo solo identifica el tema. */

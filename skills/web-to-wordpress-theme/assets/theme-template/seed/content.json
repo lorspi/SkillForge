@@ -1,0 +1,111 @@
+{
+  "settings": {
+    "blogname": "Mi Empresa",
+    "blogdescription": "Lema corto de la empresa",
+    "timezone_string": "America/Bogota",
+    "date_format": "j \\d\\e F \\d\\e Y",
+    "permalink_structure": "/%postname%/",
+    "front_page": "home",
+    "posts_page": "blog"
+  },
+  "media": {
+    "hero.jpg": "Descripción de la imagen para lectores de pantalla",
+    "servicio-1.jpg": "Descripción de la imagen"
+  },
+  "options": {
+    "phone": "(555) 123-4567",
+    "phone_e164": "+15551234567",
+    "email": "info@example.com",
+    "form_to": "info@example.com",
+    "tagline": "Lema corto de la empresa",
+    "seo_description": "Descripción por defecto del sitio para buscadores.",
+    "org_city": "Ciudad",
+    "org_country": "CO"
+  },
+  "categories": {
+    "noticias": "Noticias"
+  },
+  "types": {
+    "service": [
+      {
+        "key": "servicio-uno",
+        "title": "Servicio uno",
+        "order": 1,
+        "meta": {
+          "summary": "Resumen corto del servicio.",
+          "image": "media:servicio-1.jpg",
+          "page": ["post:page:servicios"]
+        }
+      }
+    ]
+  },
+  "posts": [
+    {
+      "key": "primera-nota",
+      "title": "Primera nota",
+      "date": "2025-01-15",
+      "categories": ["noticias"],
+      "excerpt": "Resumen de la nota.",
+      "content": "<!-- wp:paragraph -->\n<p>Texto de la nota.</p>\n<!-- /wp:paragraph -->"
+    }
+  ],
+  "pages": [
+    {
+      "key": "home",
+      "slug": "inicio",
+      "title": "Inicio",
+      "seo": { "title": "Mi Empresa | Lema", "desc": "Descripción de la portada (120 a 160 caracteres)." },
+      "blocks": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "Antetítulo",
+            "title": "Titular de la portada",
+            "text": "Texto de apoyo de la portada.",
+            "image": "media:hero.jpg",
+            "primary_label": "Contáctenos",
+            "primary_href": "/contacto/"
+          }
+        },
+        {
+          "type": "features",
+          "data": {
+            "title": "Por qué elegirnos",
+            "items": [
+              { "title": "Característica uno", "text": "Descripción breve." },
+              { "title": "Característica dos", "text": "Descripción breve." },
+              { "title": "Característica tres", "text": "Descripción breve." }
+            ]
+          }
+        },
+        { "type": "services", "data": { "title": "Servicios" } },
+        { "type": "cta", "data": { "variant": "dark", "title": "¿Hablamos?", "primary_label": "Contáctenos", "primary_href": "/contacto/" } }
+      ]
+    },
+    { "key": "servicios", "slug": "servicios", "title": "Servicios", "blocks": [ { "type": "services", "data": { "title": "Servicios" } } ] },
+    { "key": "blog", "slug": "blog", "title": "Blog", "blocks": [] },
+    {
+      "key": "contacto",
+      "slug": "contacto",
+      "title": "Contacto",
+      "blocks": [ { "type": "contact", "data": { "title": "Escríbanos", "text": "Responderemos en un día hábil." } } ]
+    },
+    {
+      "key": "privacidad",
+      "slug": "politica-de-privacidad",
+      "title": "Política de privacidad",
+      "blocks": [ { "type": "text", "data": { "title": "Política de privacidad", "body": "<p>Texto legal.</p>" } } ]
+    }
+  ],
+  "menus": {
+    "primary": [
+      { "page": "servicios" },
+      { "page": "blog" },
+      { "page": "contacto" }
+    ],
+    "footer": [
+      { "page": "privacidad" },
+      { "page": "contacto" }
+    ]
+  }
+}

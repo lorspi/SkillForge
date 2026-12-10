@@ -1,0 +1,59 @@
+/*
+ * Estilos del tema. Sustituya este archivo por el CSS del diseño original (ver
+ * references/frontend-css-js.md): las clases de blocks-render.php, header.php y footer.php
+ * deben coincidir con las de ese CSS. Lo siguiente es solo un mínimo para que el esqueleto se vea.
+ */
+@font-face {
+	font-family: "Main";
+	src: url("../fonts/main.woff2") format("woff2");
+	font-weight: 100 900;
+	font-display: swap;
+}
+
+:root {
+	--ink: #111;
+	--accent: #0057ff;
+	--muted: #5b6168;
+	--ground: #f5f6f7;
+	--paper: #fff;
+	--wrap: 1200px;
+	--gutter: clamp(1rem, 4vw, 2.5rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.6 "Main", system-ui, sans-serif; color: var(--ink); background: var(--paper); }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+
+.wrap { width: min(100% - 2 * var(--gutter), var(--wrap)); margin-inline: auto; }
+.prose > * + * { margin-top: 1em; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip-link { position: absolute; left: -9999px; }
+.skip-link:focus { left: 1rem; top: 1rem; z-index: 100; background: var(--paper); padding: .5rem 1rem; }
+
+.header__bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+.nav__list, .footer__list { display: flex; gap: 1.5rem; list-style: none; margin: 0; padding: 0; }
+.footer { background: var(--ink); color: var(--paper); padding-block: 3rem; margin-top: 4rem; }
+
+.section { padding-block: clamp(2.5rem, 6vw, 5rem); }
+.hero { display: grid; gap: 2rem; padding-block: clamp(2.5rem, 7vw, 6rem); }
+@media (min-width: 768px) { .hero { grid-template-columns: 1fr 1fr; align-items: center; } }
+.hero__title { font-size: clamp(2.25rem, 6vw, 4.5rem); line-height: 1.05; margin: 0 0 1rem; }
+.hero__actions, .cta__actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; color: var(--muted); }
+
+.features__grid, .services__list { list-style: none; padding: 0; display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+
+.btn { display: inline-flex; align-items: center; gap: .6rem; padding: .8rem 1.4rem; border: 1px solid var(--ink); text-decoration: none; }
+.btn--solid { background: var(--ink); color: var(--paper); }
+.btn--line { background: transparent; }
+
+.cta { background: var(--ink); color: var(--paper); padding-block: clamp(2.5rem, 6vw, 5rem); }
+.cta--accent { background: var(--accent); }
+.cta--dark .btn--solid, .cta--accent .btn--solid { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+.cta--dark .btn--line, .cta--accent .btn--line { color: var(--paper); border-color: var(--paper); }
+
+.form { display: grid; gap: 1rem; max-width: 40rem; position: relative; }
+.field { display: grid; gap: .3rem; }
+.field input, .field textarea { font: inherit; padding: .7rem; border: 1px solid #c8ccd0; }
+.form__status:empty { display: none; }
